@@ -1,0 +1,34 @@
+{
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Shannon",
+          "rules": [
+            {
+              "id": "shannon/authz",
+              "name": "Authorization",
+              "shortDescription": {
+                "text": "Authorization"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "shannon/authz",
+          "ruleIndex": 0,
+          "level": "warning",
+          "properties": {
+            "findingId": "AUTHZ-01"
+          },
+          "message": {
+            "text": "Caso ficticio reservado al equipo de revisión."
+          }
+        }
+      ]
+    }
+  ]
+}
